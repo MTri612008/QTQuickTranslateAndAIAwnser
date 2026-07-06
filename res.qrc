@@ -1,0 +1,9 @@
+<RCC>
+    <qresource prefix="/">
+        <file>../../Downloads/gemini.png</file>
+        <file>../../Downloads/claude.png</file>
+        <file>../../Downloads/chatgpt.png</file>
+        <file>../../Downloads/grok.png</file>
+        <file>../../Downloads/Files.png</file>
+    </qresource>
+</RCC>
